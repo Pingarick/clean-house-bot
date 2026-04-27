@@ -1,0 +1,19 @@
+# Виртуальное окружение
+.venv/
+venv/
+
+# Секретные данные
+.env
+
+# База данных (локальная)
+*.db
+
+# Файлы IDE
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
